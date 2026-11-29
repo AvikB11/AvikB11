@@ -8,3 +8,6 @@ look:
   style: dotmatrix
   color: github
   background: none
+  cards:
+  summary:
+    ring: github
