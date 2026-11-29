@@ -1,0 +1,10 @@
+# Settings: https://github.com/pedrocatalao/github-cool-readme#settings
+user: AvikB11
+show: [summary, languages, contributions, weekly, repos]
+count:
+  private: true
+  orgs: true
+look:
+  style: dotmatrix
+  color: blue
+  background: none
