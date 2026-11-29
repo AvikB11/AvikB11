@@ -6,5 +6,5 @@ count:
   orgs: true
 look:
   style: dotmatrix
-  color: blue
+  color: github
   background: none
