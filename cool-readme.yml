@@ -7,7 +7,7 @@ count:
 look:
   style: dotmatrix
   color: github
-  background: 0d1117
+  background: none
 cards:
   summary:
     ring: github
